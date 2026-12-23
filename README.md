@@ -82,6 +82,6 @@ An AI-powered application that lets users upload PDFs and ask questions about th
 
 <div align="center">
 
-[LinkedIn](https://linkedin.com/in/ashwiniv3124) &nbsp;·&nbsp; [Email](mailto: ashwiniveeresh24@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/ash3124)
+[LinkedIn](https://linkedin.com/in/ashwiniv3124) &nbsp;·&nbsp; [Email](mailto:ashwiniveeresh24@gmail.com) &nbsp;·&nbsp; [GitHub](https://github.com/ash3124)
 
 </div>
